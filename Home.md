@@ -1,1 +1,1 @@
-Welcome to the odoo-helpers wiki!
+Wiki en español sobre código de odoo 8.0
