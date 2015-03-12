@@ -1,1 +1,0 @@
-Wiki en español sobre código de odoo v8.0
