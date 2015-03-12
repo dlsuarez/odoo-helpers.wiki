@@ -1,6 +1,3 @@
-Crear wizard en odoo 8.0
-===
-
 1. Crear Wizard
 ---
 
